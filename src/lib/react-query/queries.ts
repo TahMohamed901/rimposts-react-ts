@@ -25,7 +25,7 @@ import {
   searchPosts,
   savePost,
   deleteSavedPost,
-} from "@/lib/appwrite/api";
+} from "@/lib/api";
 
 import { INewPost, INewUser, IUpdatePost, IUpdateUser } from "@/types";
 
